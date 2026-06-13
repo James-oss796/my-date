@@ -1,0 +1,69 @@
+body {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+
+  background: linear-gradient(
+    135deg,
+    #ffd6e7,
+    #ffb6c1,
+    #ffc0cb
+  );
+
+  min-height: 100vh;
+}
+
+.welcome-container,
+.page {
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+
+  text-align: center;
+}
+
+h1 {
+  color: #ff1493;
+}
+
+button {
+  border: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.yes-btn {
+  background: hotpink;
+  color: white;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+  width: 90%;
+  max-width: 400px;
+}
+
+.food-card {
+  padding: 18px;
+  border-radius: 16px;
+  border: none;
+  background: white;
+  font-size: 16px;
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.food-card:hover {
+  transform: scale(1.05);
+}
